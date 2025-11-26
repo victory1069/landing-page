@@ -1,0 +1,96 @@
+@import url(https://fonts.google.com/specimen/Epilogue);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Epilogue, sans-serif;
+}
+a {
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: hsl(0, 0%, 100%);
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.nav-left ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-left ul li{
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.nav-right a {
+    margin-right: 20px;
+    color: hsl(0, 0%, 8%);
+    font-weight: 500;
+}
+
+.nav-right button {
+    padding: 10px 20px;
+    background-color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    border: 1px solid hsl(0, 0%, 8%);
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.text-section {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.text-section h1 {
+    font-size: 70px;
+    color: hsl(0, 0%, 8%);
+}
+.text-section p {
+    font-size: 20px;
+    color: hsl(0, 0%, 41%);
+    line-height: 1.5;
+    font-weight: 500;
+}
+.text-section button {
+    width: 150px;
+    padding: 15px 0;
+    background-color: hsl(0, 0%, 8%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+}
+.clients {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+.image-section img {
+    max-width: 500px;
+    height: auto;
+}
